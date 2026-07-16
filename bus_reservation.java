@@ -114,6 +114,66 @@ public class Stop {
         System.out.println("Distance     : " + distanceFromSource + " km");
     }
 }
+public class Seat {
+
+    private int seatNumber;
+    private String seatType;      // Window, Middle, Aisle
+    private boolean booked;
+    private double fare;
+
+    // Constructor
+    public Seat(int seatNumber, String seatType, double fare) {
+        this.seatNumber = seatNumber;
+        this.seatType = seatType;
+        this.fare = fare;
+        this.booked = false;
+    }
+
+    // Getters
+    public int getSeatNumber() {
+        return seatNumber;
+    }
+
+    public String getSeatType() {
+        return seatType;
+    }
+
+    public double getFare() {
+        return fare;
+    }
+
+    public boolean isBooked() {
+        return booked;
+    }
+
+    // Book Seat
+    public void bookSeat() {
+        if (!booked) {
+            booked = true;
+            System.out.println("Seat " + seatNumber + " booked successfully.");
+        } else {
+            System.out.println("Seat " + seatNumber + " is already booked.");
+        }
+    }
+
+    // Cancel Booking
+    public void cancelBooking() {
+        if (booked) {
+            booked = false;
+            System.out.println("Booking cancelled for Seat " + seatNumber);
+        } else {
+            System.out.println("Seat " + seatNumber + " is already available.");
+        }
+    }
+
+    // Display Seat Details
+    public void displaySeat() {
+        System.out.println("Seat Number : " + seatNumber);
+        System.out.println("Seat Type   : " + seatType);
+        System.out.println("Fare        : ₹" + fare);
+        System.out.println("Status      : " + (booked ? "Booked" : "Available"));
+    }
+}
 public class Driver {
     int driverId;
     String name;
