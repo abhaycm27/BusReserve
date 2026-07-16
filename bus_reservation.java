@@ -21,6 +21,99 @@ public class Passenger {
         System.out.println("Age: " + age);
     }
 }
+public class Departure {
+    private String busNumber;
+    private String source;
+    private String destination;
+    private String departureTime;
+    private String arrivalTime;
+
+    // Constructor
+    public Departure( String busNumber, String source,
+                     String destination, String departureTime, String arrivalTime) {
+       
+        this.busNumber = busNumber;
+        this.source = source;
+        this.destination = destination;
+        this.departureTime = departureTime;
+        this.arrivalTime = arrivalTime;
+    }
+
+
+
+    public String getBusNumber() {
+        return busNumber;
+    }
+
+    public String getSource() {
+        return source;
+    }
+
+    public String getDestination() {
+        return destination;
+    }
+
+    public String getDepartureTime() {
+        return departureTime;
+    }
+
+    public String getArrivalTime() {
+        return arrivalTime;
+    }
+
+    // Display Details
+    public void displayDeparture() {
+        System.out.println("Departure ID : " + departureId);
+        System.out.println("Bus Number   : " + busNumber);
+        System.out.println("Source       : " + source);
+        System.out.println("Destination  : " + destination);
+        System.out.println("Departure    : " + departureTime);
+        System.out.println("Arrival      : " + arrivalTime);
+    }
+}
+public class Stop {
+   
+    private String stopName;
+    private String arrivalTime;
+    private String departureTime;
+    private int distanceFromSource;
+
+    // Constructor
+    public Stop( String stopName,
+                String arrivalTime, String departureTime,
+                int distanceFromSource) {
+       
+        this.stopName = stopName;
+        this.arrivalTime = arrivalTime;
+        this.departureTime = departureTime;
+        this.distanceFromSource = distanceFromSource;
+    }
+
+    public String getStopName() {
+        return stopName;
+    }
+
+    public String getArrivalTime() {
+        return arrivalTime;
+    }
+
+    public String getDepartureTime() {
+        return departureTime;
+    }
+
+    public int getDistanceFromSource() {
+        return distanceFromSource;
+    }
+
+    // Display Details
+    public void displayStop() {
+        System.out.println("Stop ID      : " + stopId);
+        System.out.println("Stop Name    : " + stopName);
+        System.out.println("Arrival Time : " + arrivalTime);
+        System.out.println("Departure Time : " + departureTime);
+        System.out.println("Distance     : " + distanceFromSource + " km");
+    }
+}
 public class Driver {
     int driverId;
     String name;
